@@ -1,0 +1,6 @@
+true_label,Hatespeech,Humour,Impoliteness,Regular,Sarcasm
+Hatespeech,37,1,19,12,0
+Humour,5,52,11,34,11
+Impoliteness,47,20,106,21,6
+Regular,55,175,76,779,66
+Sarcasm,4,12,8,25,18

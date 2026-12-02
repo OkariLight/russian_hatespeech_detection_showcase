@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.idea/
+.env
+outputs/
+data/*
+!data/sample_synthetic.csv
+*.h5
+*.safetensors
+*.pt
+*.bin
+*.db
